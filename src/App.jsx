@@ -16,7 +16,7 @@ function App() {
 
     try {
       const response = await axios.post(
-        'http://localhost:8080/api/email/generate',
+        'https://email-writer-backend-1-tgxw.onrender.com/api/email/generate',
         {
           emailContent,
           tone,
